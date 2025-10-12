@@ -12,5 +12,6 @@ namespace TelebeQiymetSistemi
         public double Id { get; set; }
         public int Yas { get; set; }
         public double ortalama {  get; set; }
+        public double boy { get; set; }
     }
 }
