@@ -1,0 +1,14 @@
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\bin\Debug\net8.0\TelebeQiymetSistemi.exe
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\bin\Debug\net8.0\TelebeQiymetSistemi.deps.json
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\bin\Debug\net8.0\TelebeQiymetSistemi.runtimeconfig.json
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\bin\Debug\net8.0\TelebeQiymetSistemi.dll
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\bin\Debug\net8.0\TelebeQiymetSistemi.pdb
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.AssemblyInfoInputs.cache
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.AssemblyInfo.cs
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.csproj.CoreCompileInputs.cache
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.dll
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\refint\TelebeQiymetSistemi.dll
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.pdb
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\TelebeQiymetSistemi.genruntimeconfig.cache
+C:\Users\vivex\Desktop\C#\TelebeQiymetSistemi\TelebeQiymetSistemi\obj\Debug\net8.0\ref\TelebeQiymetSistemi.dll
