@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TelebeQiymetSistemi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bbfee6bebace5eff9f9a0f2ad231778580385245")]
 [assembly: System.Reflection.AssemblyProductAttribute("TelebeQiymetSistemi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TelebeQiymetSistemi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
